@@ -1,0 +1,12 @@
+Data: 24-08-2025 23:25 Função: 'CRIAR_CLIENTE' executada com argumentos: (<__main__.Menu object at 0x7f553878b790>, [<self.__class__.__name__>:(1010)>]) e {}.
+Retornou None
+Data: 24-08-2025 23:25 Função: 'CRIAR_CONTA' executada com argumentos: (<__main__.Menu object at 0x7f553878b790>, 1, [<self.__class__.__name__>:(1010)>], [<ContaCorrente:('0001','1','j')>]) e {}.
+Retornou None
+Data: 24-08-2025 23:31 Função: 'CRIAR_CLIENTE' executada com argumentos: [(<__main__.Menu object at 0x7f82783e3790>, [<self.__class__.__name__>:(1010)>])] e {}.
+Retornou None
+Data: 24-08-2025 23:31 Função: 'CRIAR_CONTA' executada com argumentos: [(<__main__.Menu object at 0x7f82783e3790>, 1, [<self.__class__.__name__>:(1010)>], [<ContaCorrente:('0001','1','j')>])] e {}.
+Retornou None
+Data: 24-08-2025 23:43 Função: 'CRIAR_CLIENTE' executada com argumentos: (<__main__.Menu object at 0x7f24b1843970>, [<PessoaFisica:('jairo','1010')>]) e {}.
+Retornou None
+Data: 24-08-2025 23:43 Função: 'CRIAR_CONTA' executada com argumentos: (<__main__.Menu object at 0x7f24b1843970>, 1, [<PessoaFisica:('jairo','1010')>], [<ContaCorrente:('0001','1','jairo')>]) e {}.
+Retornou None
